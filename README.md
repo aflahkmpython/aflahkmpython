@@ -1,6 +1,6 @@
 # 💫 About Me:
 <br>Full Stack Developer | Python • Django • React
-<br>A passionate full-stack developer with a strong foundation in building scalable web applications using Python, Django, and modern front-end technologies. I enjoy turning ideas into real-world solutions and continuously improving my skills through hands-on projects.<br> I have experience developing and maintaining web applications, integrating APIs, and building RESTful services. My work focuses on creating efficient, user-friendly asdfgh systems with clean and maintainable code.<br>
+<br>A passionate full-stack developer with a strong foundation in building scalable web applications using Python, Django, and modern front-end technologies. I enjoy turning ideas into real-world solutions and continuously improving my skills through hands-on projects.<br> I have experience developing and maintaining web applications, integrating APIs, and building RESTful services. My work focuses on creating efficient, user-friendly systems with clean and maintainable code.<br>
 
 
 ## 🌐 Socials:
