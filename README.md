@@ -1,7 +1,7 @@
 # 💫 About Me:
 <br>Full Stack Developer | Python • Django • React
 <br>A passionate full-stack developer with a strong foundation in building scalable web applications using Python, Django, and modern front-end technologies. I enjoy turning ideas into real-world solutions and continuously improving my skills through hands-on projects.<br> I have experience developing and maintaining web applications, integrating APIs, and building RESTful services. My work focuses on creating efficient, user-friendly systems with clean and maintainable code.<br>
-ds
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aflah km) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aflahkmwork@gmail.com) 
